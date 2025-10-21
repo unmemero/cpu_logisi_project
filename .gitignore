@@ -17,7 +17,7 @@
 # Debugger Files
 *.pdb
 
-# Compiled Dynamic libraries
+# Compiled Dynamic librariesAllow
 *.so
 *.dylib
 *.dll
@@ -39,3 +39,6 @@
 
 # debug information files
 *.dwo
+!tests/out
+demo.mp4
+__pycache__/
